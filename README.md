@@ -11,7 +11,11 @@
 <br>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3500&pause=1000&color=FF6EC7&center=true&vCenter=true&width=750&height=70&multiline=true&lines=I'm+a+student+of+Computer+Engineering+at+FIUBA%0ASoy+estudiante+de+Ingenier%C3%ADa+Inform%C3%A1tica+en+FIUBA;I'm+from+Buenos+Aires%2C+Argentina%0ASoy+de+Buenos+Aires%2C+Argentina;Be+welcome!%0ABienvenido%2Fa!" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3500&pause=1000&color=FF6EC7&center=true&vCenter=true&width=750&lines=I'm+a+student+of+Computer+Engineering+at+FIUBA;I'm+from+Buenos+Aires%2C+Argentina;Be+welcome!" alt="Typing SVG EN" />
+</div>
+
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3500&pause=1000&color=FF6EC7&center=true&vCenter=true&width=750&lines=Soy+estudiante+de+Ingenier%C3%ADa+Inform%C3%A1tica+en+FIUBA;Soy+de+Buenos+Aires%2C+Argentina;Bienvenido%2Fa!" alt="Typing SVG ES" />
 </div>
 
 <br>
@@ -28,6 +32,8 @@
   <samp>Perfil académico y de materias de FIUBA • Podés encontrar mis links en <a href="#contact-me">Contact Me</a></samp>
 </div>
 
+<br>
+
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:241432,50:e052a0,100:241432&height=3" alt="Divider" />
 
 <br>
@@ -42,7 +48,7 @@
 </p>
 
 <p align="center">
-  <img width="46%" src="https://streak-stats.demolab.com/?user=sabrusarmiento&background=241432&border=3a2152&stroke=3a2152&ring=e052a0&fire=ff6ec7&currStreakNum=e0e0e0&sideNums=e0e0e0&currStreakLabel=9b5de5&sideLabels=e052a0&dates=e0e0e0" alt="Streak Stats" />
+  <img width="46%" src="https://streak-stats.demolab.com/?user=sabrusarmiento&background=241432&border=3a2152&stroke=3a2152&ring=e052a0&fire=ff6ec7&currStreakNum=e0e0e0&sideNums=e0e0e0&currStreakLabel=9b5de5&sideLabels=e0e0e0&dates=e0e0e0" alt="Streak Stats" />
 </p>
 
 <br>
@@ -70,17 +76,9 @@
 </div>
 <br>
 <div align="center">
-  <a href="mailto:sabrisarmientodev@gmail.com">
-    <img src="https://img.shields.io/badge/GMAIL-241432?style=for-the-badge&logo=gmail&logoColor=FF6EC7" alt="Gmail" />
-  </a>
-  <!--
-  <a href="https://www.linkedin.com/in/TU_USUARIO_DE_LINKEDIN">
-    <img src="https://img.shields.io/badge/LINKEDIN-241432?style=for-the-badge&logo=linkedin&logoColor=FF6EC7" alt="LinkedIn" />
-  </a>
-  -->
-  <a href="https://github.com/sabrisarmiento">
-    <img src="https://img.shields.io/badge/MAIN_GITHUB-241432?style=for-the-badge&logo=github&logoColor=FF6EC7" alt="Main GitHub" />
-  </a>
+  <a href="mailto:sabrisarmientodev@gmail.com"><img src="https://img.shields.io/badge/GMAIL-241432?style=for-the-badge&logo=gmail&logoColor=FF6EC7" alt="Gmail" /></a>&nbsp;<!--
+  <a href="https://www.linkedin.com/in/PONER_LINKEDIN_DESPUES"><img src="https://img.shields.io/badge/LINKEDIN-241432?style=for-the-badge&logo=linkedin&logoColor=FF6EC7" alt="LinkedIn" /></a>&nbsp;
+  --><a href="https://github.com/sabrisarmiento"><img src="https://img.shields.io/badge/MAIN_GITHUB-241432?style=for-the-badge&logo=github&logoColor=FF6EC7" alt="Main GitHub" /></a>
 </div>
 
 <br>
