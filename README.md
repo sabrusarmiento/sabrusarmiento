@@ -11,11 +11,7 @@
 <br>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=24&duration=3500&pause=1000&color=FF6EC7&center=true&vCenter=true&width=750&lines=I'm+a+student+of+Computer+Engineering+at+FIUBA;I'm+from+Buenos+Aires%2C+Argentina;Be+welcome!;" alt="Typing SVG" />
-</div>
-
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=24&duration=3500&pause=1000&color=FF6EC7&center=true&vCenter=true&width=750&lines=Soy+estudiante+de+Ingenier%C3%ADa+Inform%C3%A1tica+en+FIUBA;Soy+de+Buenos+Aires%2C+Argentina;Bienvenido/a!;" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3500&pause=1000&color=FF6EC7&center=true&vCenter=true&width=750&height=70&multiline=true&lines=I'm+a+student+of+Computer+Engineering+at+FIUBA%0ASoy+estudiante+de+Ingenier%C3%ADa+Inform%C3%A1tica+en+FIUBA;I'm+from+Buenos+Aires%2C+Argentina%0ASoy+de+Buenos+Aires%2C+Argentina;Be+welcome!%0ABienvenido%2Fa!" alt="Typing SVG" />
 </div>
 
 <br>
@@ -32,20 +28,21 @@
   <samp>Perfil académico y de materias de FIUBA • Podés encontrar mis links en <a href="#contact-me">Contact Me</a></samp>
 </div>
 
-<br>
-
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:241432,50:e052a0,100:241432&height=3" alt="Divider" />
 
 <br>
 
 <p align="center">
-  <img align="middle" width="36%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=sabrusarmiento&theme=transparent&animation=sequence&title_color=e052a0&text_color=e0e0e0&bg_color=241432&border_color=3a2152&icon_color=9b5de5&chart_color=ff6ec7" alt="Stats" />
-  <img align="middle" width="36%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=sabrusarmiento&theme=transparent&animation=sequence&utcOffset=-3&title_color=e052a0&text_color=e0e0e0&bg_color=241432&border_color=3a2152&icon_color=9b5de5&chart_color=ff6ec7" alt="Commits" />
+  <img width="72%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sabrusarmiento&theme=transparent&animation=sequence&name=sabrusarmiento&title_color=e052a0&text_color=e0e0e0&bg_color=241432&border_color=3a2152&icon_color=9b5de5&chart_color=ff6ec7" alt="Profile Details" />
 </p>
 
 <p align="center">
-  <img align="middle" width="52%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sabrusarmiento&theme=transparent&animation=sequence&name=sabrusarmiento&title_color=e052a0&text_color=e0e0e0&bg_color=241432&border_color=3a2152&icon_color=9b5de5&chart_color=ff6ec7" alt="Profile Details" />
-  <img align="middle" width="38%" src="https://streak-stats.demolab.com/?user=sabrusarmiento&background=241432&border=3a2152&stroke=3a2152&ring=e052a0&fire=ff6ec7&currStreakNum=e0e0e0&sideNums=e0e0e0&currStreakLabel=9b5de5&sideLabels=e0e0e0&dates=e0e0e0" alt="Streak Stats" />
+  <img align="middle" width="35%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=sabrusarmiento&theme=transparent&animation=sequence&title_color=e052a0&text_color=e0e0e0&bg_color=241432&border_color=3a2152&icon_color=9b5de5&chart_color=ff6ec7" alt="Stats" />
+  <img align="middle" width="35%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=sabrusarmiento&theme=transparent&animation=sequence&utcOffset=-3&title_color=e052a0&text_color=e0e0e0&bg_color=241432&border_color=3a2152&icon_color=9b5de5&chart_color=ff6ec7" alt="Commits" />
+</p>
+
+<p align="center">
+  <img width="46%" src="https://streak-stats.demolab.com/?user=sabrusarmiento&background=241432&border=3a2152&stroke=3a2152&ring=e052a0&fire=ff6ec7&currStreakNum=e0e0e0&sideNums=e0e0e0&currStreakLabel=9b5de5&sideLabels=e052a0&dates=e0e0e0" alt="Streak Stats" />
 </p>
 
 <br>
@@ -89,7 +86,6 @@
 <br>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:241432,50:e052a0,100:241432&height=3" alt="Divider" />
-
 
 <br>
 
