@@ -44,8 +44,8 @@
 </p>
 
 <p align="center">
-  <img align="middle" width="46%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sabrusarmiento&theme=transparent&animation=sequence&name=sabrusarmiento&title_color=e052a0&text_color=e0e0e0&bg_color=241432&border_color=3a2152&icon_color=9b5de5&chart_color=ff6ec7" alt="Profile Details" />
-  <img align="middle" width="33%" src="https://streak-stats.demolab.com/?user=sabrusarmiento&background=241432&border=3a2152&stroke=3a2152&ring=e052a0&fire=ff6ec7&currStreakNum=e0e0e0&sideNums=e0e0e0&currStreakLabel=9b5de5&sideLabels=e052a0&dates=e0e0e0" alt="Streak Stats" />
+  <img align="middle" width="52%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sabrusarmiento&theme=transparent&animation=sequence&name=sabrusarmiento&title_color=e052a0&text_color=e0e0e0&bg_color=241432&border_color=3a2152&icon_color=9b5de5&chart_color=ff6ec7" alt="Profile Details" />
+  <img align="middle" width="38%" src="https://streak-stats.demolab.com/?user=sabrusarmiento&background=241432&border=3a2152&stroke=3a2152&ring=e052a0&fire=ff6ec7&currStreakNum=e0e0e0&sideNums=e0e0e0&currStreakLabel=9b5de5&sideLabels=e0e0e0&dates=e0e0e0" alt="Streak Stats" />
 </p>
 
 <br>
