@@ -1,6 +1,8 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:241432,100:e052a0&height=120&section=header" alt="Header" />
 
-<br>
+<div align="center">
+  <img src="https://github.com/sabrusarmiento/sabrusarmiento/blob/main/404%20cat%20pink.gif?raw=true" width="150" alt="404 cat pink" />
+</div>
 
 <div align="center">
   <samp>Computer Engineering Student • FIUBA</samp>
