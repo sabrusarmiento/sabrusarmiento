@@ -11,11 +11,11 @@
 <br>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3500&pause=1000&color=FF6EC7&center=true&vCenter=true&width=750&lines=I'm+a+student+of+Computer+Engineering+at+FIUBA;I'm+from+Buenos+Aires%2C+Argentina;Be+welcome!" alt="Typing SVG EN" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3500&pause=1000&color=FF6EC7&center=true&vCenter=true&width=750&lines=Computer+Engineering+student+at+FIUBA;I'm+from+Buenos+Aires%2C+Argentina;Be+welcome!" alt="Typing SVG EN" />
 </div>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3500&pause=1000&color=FF6EC7&center=true&vCenter=true&width=750&lines=Soy+estudiante+de+Ingenier%C3%ADa+Inform%C3%A1tica+en+FIUBA;Soy+de+Buenos+Aires%2C+Argentina;Bienvenido%2Fa!" alt="Typing SVG ES" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3500&pause=1000&color=FF6EC7&center=true&vCenter=true&width=750&lines=Estudiante+de+Ing.+Inform%C3%A1tica+en+FIUBA;Soy+de+Buenos+Aires%2C+Argentina;Bienvenido%2Fa!" alt="Typing SVG ES" />
 </div>
 
 <br>
