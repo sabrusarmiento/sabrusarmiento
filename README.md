@@ -76,9 +76,9 @@
 </div>
 <br>
 <div align="center">
-  <a href="mailto:sabrisarmientodev@gmail.com"><img src="https://img.shields.io/badge/GMAIL-241432?style=for-the-badge&logo=gmail&logoColor=FF6EC7" alt="Gmail" /></a>&nbsp;<!--
-  <a href="https://www.linkedin.com/in/PONER_LINKEDIN_DESPUES"><img src="https://img.shields.io/badge/LINKEDIN-241432?style=for-the-badge&logo=linkedin&logoColor=FF6EC7" alt="LinkedIn" /></a>&nbsp;
-  --><a href="https://github.com/sabrisarmiento"><img src="https://img.shields.io/badge/MAIN_GITHUB-241432?style=for-the-badge&logo=github&logoColor=FF6EC7" alt="Main GitHub" /></a>
+  <a href="mailto:sabrisarmientodev@gmail.com"><img src="https://img.shields.io/badge/GMAIL-241432?style=for-the-badge&logo=gmail&logoColor=FF6EC7" alt="Gmail" /></a>&nbsp;
+  <a href="https://www.linkedin.com/in/sabrisarmiento"><img src="https://custom-icon-badges.demolab.com/badge/LINKEDIN-241432?style=for-the-badge&logo=linkedin&logoColor=FF6EC7" alt="LinkedIn" /></a>&nbsp;
+  <a href="https://github.com/sabrisarmiento"><img src="https://img.shields.io/badge/MAIN_GITHUB-241432?style=for-the-badge&logo=github&logoColor=FF6EC7" alt="Main GitHub" /></a>
 </div>
 
 <br>
